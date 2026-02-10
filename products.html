@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fashion Haven - Products</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="index.html" onclick="transitionTo(this.href);return false;">Home</a></li>
+<li><a href="about.html" onclick="transitionTo(this.href);return false;">About</a></li>
+<li><a href="products.html" onclick="transitionTo(this.href);return false;">Products</a></li>
+<li><a href="contact.html" onclick="transitionTo(this.href);return false;">Contact</a></li>
+</ul>
+</nav>
+<div id="transition"></div>
+<div id="products" class="page active">
+<section>
+<h1>Our Collections</h1>
+<p>Browse dresses and jewels with easy filters. Hover for magic!</p>
+<div class="filters">
+<button onclick="filterProducts('all')" class="active">All</button>
+<button onclick="filterProducts('dress')">Dresses</button>
+<button onclick="filterProducts('jewel')">Jewels</button>
+</div>
+<div class="products-grid">
+<div class="product" data-category="dress">
+<img src="https://images.unsplash.com/photo-1514364108265-fc41f18a7a91?w=300&h=250&fit=crop&auto=format" alt="Summer Dress">
+<div class="product-info">
+<h3>Summer Maxi Dress</h3>
+<p>₹2,499</p>
+</div>
+</div>
+<div class="product" data-category="jewel">
+<img src="https://images.unsplash.com/photo-1573954517588-f6dc7f6e9741?w=300&h=250&fit=crop&auto=format" alt="Necklace">
+<div class="product-info">
+<h3>Gold Necklace</h3>
+<p>₹1,899</p>
+</div>
+</div>
+<div class="product" data-category="dress">
+<img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300&h=250&fit=crop&auto=format" alt="Evening Dress">
+<div class="product-info">
+<h3>Evening Gown</h3>
+<p>₹4,999</p>
+</div>
+</div>
+<div class="product" data-category="jewel">
+<img src="https://images.unsplash.com/photo-1558998216-20f492edb8a4?w=300&h=250&fit=crop&auto=format" alt="Earrings">
+<div class="product-info">
+<h3>Diamond Earrings</h3>
+<p>₹3,299</p>
+</div>
+</div>
+<div class="product" data-category="dress">
+<img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=300&h=250&fit=crop&auto=format" alt="Casual Dress">
+<div class="product-info">
+<h3>Casual Shift Dress</h3>
+<p>₹1,799</p>
+</div>
+</div>
+<div class="product" data-category="jewel">
+<img src="https://images.unsplash.com/photo-1585435557342-9de3a811ad7b?w=300&h=250&fit=crop&auto=format" alt="Bracelet">
+<div class="product-info">
+<h3>Crystal Bracelet</h3>
+<p>₹1,299</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
