@@ -34,8 +34,5 @@ function transitionTo(url) {
                                                                 });
                                                                 document.querySelectorAll('.product').forEach(p => observer.observe(p));
 
-                                                                // Form submission (prevent default for demo)
-                                                                document.querySelector('form')?.addEventListener('submit', e => {
-                                                                  e.preventDefault();
-                                                                    alert('Message sent! (Demo)');
-                                                                    });
+                                                                                                                                // Netlify Forms handles submission natively via the form action.
+                                                                // No custom JS override needed — the form POSTs to Netlify and redirects to success.html.

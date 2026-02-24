@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fashion Haven - Thank You</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="index.html" onclick="transitionTo(this.href);return false;">Home</a></li>
+<li><a href="about.html" onclick="transitionTo(this.href);return false;">About</a></li>
+<li><a href="products.html" onclick="transitionTo(this.href);return false;">Products</a></li>
+<li><a href="contact.html" onclick="transitionTo(this.href);return false;">Contact</a></li>
+</ul>
+</nav>
+<div id="transition"></div>
+<div id="success" class="page active">
+<section class="success-message">
+<h1>Thank You!</h1>
+<p>Your message has been sent successfully. We'll get back to you shortly.</p>
+<a href="index.html" class="back-home-btn" onclick="transitionTo(this.href);return false;">Back to Home</a>
+</section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
